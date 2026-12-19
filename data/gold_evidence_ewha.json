@@ -1,0 +1,17 @@
+{
+  "_note": "EVALUATION ONLY. Never load this file in indexing, retrieval, or prompts. Gold evidence per Ewha question, labeled by hand from data/ewha.pdf (2017-08-16). A retrieved chunk counts as gold if its article_ids intersect gold_articles or its chunk_id starts with a gold_chunk_prefixes entry.",
+  "items": {
+    "row-0001": {"gold_articles": ["제31조"], "gold_chunk_prefixes": [], "anchor": "재입학은 1회에 한하여", "page": 7, "note": "제31조②"},
+    "row-0002": {"gold_articles": ["제28조"], "gold_chunk_prefixes": [], "anchor": "제적한다", "page": 7, "note": "부정형; 보조 근거 제41조④"},
+    "row-0003": {"gold_articles": [], "gold_chunk_prefixes": ["ewha-e2-addendum-0143"], "anchor": "1980학년도 이전 입학생", "page": 20, "note": "부칙(1981.5.19)② 성적표; 부정형"},
+    "row-0004": {"gold_articles": [], "gold_chunk_prefixes": [], "no_source": true, "page": null, "note": "복수전공 신청 자격(1학년 이수, 평점 2.50)이 학칙에 없음. 제47조는 정의만 있음. Recall 분모에서 제외"},
+    "row-0005": {"gold_articles": ["제3조"], "gold_chunk_prefixes": [], "anchor": "서대문구", "page": 1, "note": ""},
+    "row-0006": {"gold_articles": ["제47조"], "gold_chunk_prefixes": [], "anchor": "융합전공", "page": 11, "note": "단서가 선택지에만 있음"},
+    "row-0007": {"gold_articles": ["제34조"], "gold_chunk_prefixes": [], "anchor": "필수과목과 선택과목으로 구분", "page": 7, "note": "제32조가 혼동 근거"},
+    "row-0008": {"gold_articles": ["제45조"], "gold_chunk_prefixes": [], "anchor": "계절학기", "page": 10, "note": "제45조⑤"},
+    "row-0009": {"gold_articles": ["제40조"], "gold_chunk_prefixes": [], "anchor": "출석으로 인정", "page": 9, "note": "제40조②; 부정형"},
+    "row-0010": {"gold_articles": ["제24조"], "gold_chunk_prefixes": [], "anchor": "재학연한에 산입하지 아니한다", "page": 5, "note": "제24조⑥; 부정형"},
+    "row-0011": {"gold_articles": ["제34조"], "gold_chunk_prefixes": [], "anchor": "필수과목과 선택과목으로 구분", "page": 7, "note": ""},
+    "row-0012": {"gold_articles": ["제35조", "제35조의2"], "gold_chunk_prefixes": [], "anchor": "학점취득특별시험", "page": 7, "note": "단서가 선택지에만 있음"}
+  }
+}

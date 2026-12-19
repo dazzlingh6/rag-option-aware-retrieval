@@ -1,0 +1,49 @@
+diff --git a/run.py b/run.py
+index f2e146f..21a8b68 100644
+--- a/run.py
++++ b/run.py
+@@ -35,7 +35,9 @@ def make_run_config(args, question_count: int, passage_count: int | None) -> dic
+         "sdk_max_retries": 0,
+         "passage_embedding_model": PASSAGE_MODEL if args.mode == "rag" else None,
+         "query_embedding_model": QUERY_MODEL if args.mode == "rag" else None,
+-        "retrieval": "cosine-vector" if args.mode == "rag" else None,
++        "retrieval": ("cosine-vector" if args.retrieval == "vector"
++                      else f"option-aware-{args.retrieval}") if args.mode == "rag" else None,
++        "retrieval_strategy": args.retrieval if args.mode == "rag" else None,
+         "top_k": args.top_k if args.mode == "rag" else None,
+         "chunk_size": 900 if args.mode == "rag" else None,
+         "chunk_overlap": (0 if getattr(args, "chunking", "baseline") == "structure" else 150)
+@@ -64,6 +66,9 @@ def main():
+     parser.add_argument("--chunking", choices=["baseline", "structure"], default="baseline")
+     parser.add_argument("--mode", choices=["rag", "llm-only"], default="rag")
+     parser.add_argument("--top-k", type=int, default=3)
++    parser.add_argument("--retrieval", default="vector",
++                        choices=["vector", "question", "concat", "per_option", "per_option_cov"],
++                        help="vector = E1/E2 baseline; others = E4 Option-aware strategies")
+     parser.add_argument("--limit", type=int, default=None,
+                         help="Quick API smoke test only; omit for final eval")
+     parser.add_argument("--validate-only", action="store_true",
+@@ -141,7 +146,13 @@ def main():
+         }
+         try:
+             if use_ewha:
+-                evidence = retrieve(client, question, chunks, vectors, args.top_k)
++                if args.retrieval == "vector":
++                    evidence = retrieve(client, question, chunks, vectors, args.top_k)
++                else:
++                    from src.option_retriever import retrieve as option_retrieve
++                    evidence, query_names = option_retrieve(
++                        client, question, chunks, vectors, args.top_k, args.retrieval)
++                    row["retrieval_queries"] = query_names
+             row["retrieved"] = [
+                 {
+                     "chunk_id": x["chunk_id"],
+@@ -149,6 +160,8 @@ def main():
+                     "page": x["page"],
+                     "article_ids": x.get("article_ids", []),
+                     "score": round(x["score"], 4),
++                    **({"matched_queries": x["matched_queries"]}
++                       if "matched_queries" in x else {}),
+                 }
+                 for x in evidence
+             ]

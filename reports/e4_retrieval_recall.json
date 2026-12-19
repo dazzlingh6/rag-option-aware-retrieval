@@ -1,0 +1,1816 @@
+{
+  "n_scored": 11,
+  "summary": {
+    "question": {
+      "recall@1": 0.6363636363636364,
+      "recall@3": 0.8181818181818182,
+      "recall@5": 0.8181818181818182,
+      "hits@1": 7,
+      "hits@3": 9,
+      "hits@5": 9,
+      "mrr": 0.7424242424242423
+    },
+    "concat": {
+      "recall@1": 0.9090909090909091,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "hits@1": 10,
+      "hits@3": 11,
+      "hits@5": 11,
+      "mrr": 0.9393939393939394
+    },
+    "per_option": {
+      "recall@1": 0.8181818181818182,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "hits@1": 9,
+      "hits@3": 11,
+      "hits@5": 11,
+      "mrr": 0.893939393939394
+    },
+    "per_option_cov": {
+      "recall@1": 0.8181818181818182,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "hits@1": 9,
+      "hits@3": 11,
+      "hits@5": 11,
+      "mrr": 0.893939393939394
+    }
+  },
+  "best": "concat",
+  "query_embedding_requests": 48,
+  "rows": [
+    {
+      "question_id": "row-0001",
+      "no_source": false,
+      "question": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0048-part-001",
+          "ewha-e2-article-0045-part-001",
+          "ewha-e2-article-0046-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제31조"
+          ],
+          [
+            "제28조"
+          ],
+          [
+            "제29조"
+          ]
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q0"
+        ],
+        "top3_support": [
+          [
+            "q0"
+          ],
+          [],
+          []
+        ]
+      },
+      "concat": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0048-part-001",
+          "ewha-e2-article-0045-part-001",
+          "ewha-e2-article-0046-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제31조"
+          ],
+          [
+            "제28조"
+          ],
+          [
+            "제29조"
+          ]
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q0"
+        ],
+        "top3_support": [
+          [
+            "q0"
+          ],
+          [],
+          []
+        ]
+      },
+      "per_option": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0048-part-001",
+          "ewha-e2-article-0045-part-001",
+          "ewha-e2-article-0046-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제31조"
+          ],
+          [
+            "제28조"
+          ],
+          [
+            "제29조"
+          ]
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q0"
+        ],
+        "top3_support": [
+          [
+            "q0"
+          ],
+          [],
+          []
+        ]
+      },
+      "per_option_cov": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0048-part-001",
+          "ewha-e2-article-0045-part-001",
+          "ewha-e2-article-0046-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제31조"
+          ],
+          [
+            "제28조"
+          ],
+          [
+            "제29조"
+          ]
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q0"
+        ],
+        "top3_support": [
+          [
+            "q0"
+          ],
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "question_id": "row-0002",
+      "no_source": false,
+      "question": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0045-part-001",
+          "ewha-e2-article-0099-part-001",
+          "ewha-e2-article-0098-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제28조"
+          ],
+          [
+            "제59조"
+          ],
+          [
+            "제58조"
+          ]
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q0"
+        ],
+        "top3_support": [
+          [
+            "q0"
+          ],
+          [],
+          []
+        ]
+      },
+      "concat": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0045-part-001",
+          "ewha-e2-article-0066-part-001",
+          "ewha-e2-article-0099-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제28조"
+          ],
+          [
+            "제41조"
+          ],
+          [
+            "제59조"
+          ]
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q_concat"
+        ],
+        "top3_support": [
+          [
+            "q_concat"
+          ],
+          [],
+          []
+        ]
+      },
+      "per_option": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0045-part-001",
+          "ewha-e2-article-0066-part-001",
+          "ewha-e2-article-0099-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제28조"
+          ],
+          [
+            "제41조"
+          ],
+          [
+            "제59조"
+          ]
+        ],
+        "n_queries": 5,
+        "query_names": [
+          "q0",
+          "q_A",
+          "q_B",
+          "q_C",
+          "q_D"
+        ],
+        "top3_support": [
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q_A",
+            "q_B"
+          ],
+          [
+            "q0",
+            "q_A"
+          ]
+        ]
+      },
+      "per_option_cov": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0045-part-001",
+          "ewha-e2-article-0066-part-001",
+          "ewha-e2-article-0099-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제28조"
+          ],
+          [
+            "제41조"
+          ],
+          [
+            "제59조"
+          ]
+        ],
+        "n_queries": 5,
+        "query_names": [
+          "q0",
+          "q_A",
+          "q_B",
+          "q_C",
+          "q_D"
+        ],
+        "top3_support": [
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q_A",
+            "q_B"
+          ],
+          [
+            "q0",
+            "q_A"
+          ]
+        ]
+      }
+    },
+    {
+      "question_id": "row-0003",
+      "no_source": false,
+      "question": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-addendum-0143-part-002",
+          "ewha-e2-addendum-0143-part-001",
+          "ewha-e2-addendum-0157-part-001"
+        ],
+        "top3_articles": [
+          [],
+          [],
+          []
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q0"
+        ],
+        "top3_support": [
+          [
+            "q0"
+          ],
+          [],
+          []
+        ]
+      },
+      "concat": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-addendum-0143-part-002",
+          "ewha-e2-addendum-0143-part-001",
+          "ewha-e2-article-0064-part-002"
+        ],
+        "top3_articles": [
+          [],
+          [],
+          [
+            "제39조"
+          ]
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q_concat"
+        ],
+        "top3_support": [
+          [
+            "q_concat"
+          ],
+          [],
+          []
+        ]
+      },
+      "per_option": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-addendum-0143-part-002",
+          "ewha-e2-addendum-0143-part-001",
+          "ewha-e2-addendum-0157-part-001"
+        ],
+        "top3_articles": [
+          [],
+          [],
+          []
+        ],
+        "n_queries": 5,
+        "query_names": [
+          "q0",
+          "q_A",
+          "q_B",
+          "q_C",
+          "q_D"
+        ],
+        "top3_support": [
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_B"
+          ]
+        ]
+      },
+      "per_option_cov": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-addendum-0143-part-002",
+          "ewha-e2-addendum-0143-part-001",
+          "ewha-e2-addendum-0157-part-001"
+        ],
+        "top3_articles": [
+          [],
+          [],
+          []
+        ],
+        "n_queries": 5,
+        "query_names": [
+          "q0",
+          "q_A",
+          "q_B",
+          "q_C",
+          "q_D"
+        ],
+        "top3_support": [
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_B",
+            "q_C"
+          ]
+        ]
+      }
+    },
+    {
+      "question_id": "row-0004",
+      "no_source": true,
+      "question": {
+        "rank": null,
+        "top3": [
+          "ewha-e2-addendum-0176-part-001",
+          "ewha-e2-addendum-0184-part-001",
+          "ewha-e2-article-0074-part-001"
+        ],
+        "top3_articles": [
+          [],
+          [],
+          [
+            "제47조"
+          ]
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q0"
+        ],
+        "top3_support": [
+          [
+            "q0"
+          ],
+          [],
+          []
+        ]
+      },
+      "concat": {
+        "rank": null,
+        "top3": [
+          "ewha-e2-addendum-0176-part-001",
+          "ewha-e2-addendum-0273-part-001",
+          "ewha-e2-addendum-0184-part-001"
+        ],
+        "top3_articles": [
+          [],
+          [],
+          []
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q_concat"
+        ],
+        "top3_support": [
+          [
+            "q_concat"
+          ],
+          [],
+          []
+        ]
+      },
+      "per_option": {
+        "rank": null,
+        "top3": [
+          "ewha-e2-addendum-0176-part-001",
+          "ewha-e2-addendum-0184-part-001",
+          "ewha-e2-article-0074-part-001"
+        ],
+        "top3_articles": [
+          [],
+          [],
+          [
+            "제47조"
+          ]
+        ],
+        "n_queries": 5,
+        "query_names": [
+          "q0",
+          "q_A",
+          "q_B",
+          "q_C",
+          "q_D"
+        ],
+        "top3_support": [
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_B",
+            "q_C"
+          ]
+        ]
+      },
+      "per_option_cov": {
+        "rank": null,
+        "top3": [
+          "ewha-e2-addendum-0176-part-001",
+          "ewha-e2-addendum-0184-part-001",
+          "ewha-e2-article-0074-part-001"
+        ],
+        "top3_articles": [
+          [],
+          [],
+          [
+            "제47조"
+          ]
+        ],
+        "n_queries": 5,
+        "query_names": [
+          "q0",
+          "q_A",
+          "q_B",
+          "q_C",
+          "q_D"
+        ],
+        "top3_support": [
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_B",
+            "q_C"
+          ]
+        ]
+      }
+    },
+    {
+      "question_id": "row-0005",
+      "no_source": false,
+      "question": {
+        "rank": 2,
+        "top3": [
+          "ewha-e2-article-0004-part-001",
+          "ewha-e2-article-0005-part-001",
+          "ewha-e2-form-0285-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제2조"
+          ],
+          [
+            "제3조"
+          ],
+          []
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q0"
+        ],
+        "top3_support": [
+          [
+            "q0"
+          ],
+          [],
+          []
+        ]
+      },
+      "concat": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0005-part-001",
+          "ewha-e2-article-0004-part-001",
+          "ewha-e2-form-0285-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제3조"
+          ],
+          [
+            "제2조"
+          ],
+          []
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q_concat"
+        ],
+        "top3_support": [
+          [
+            "q_concat"
+          ],
+          [],
+          []
+        ]
+      },
+      "per_option": {
+        "rank": 2,
+        "top3": [
+          "ewha-e2-article-0004-part-001",
+          "ewha-e2-article-0005-part-001",
+          "ewha-e2-form-0285-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제2조"
+          ],
+          [
+            "제3조"
+          ],
+          []
+        ],
+        "n_queries": 5,
+        "query_names": [
+          "q0",
+          "q_A",
+          "q_B",
+          "q_C",
+          "q_D"
+        ],
+        "top3_support": [
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ]
+        ]
+      },
+      "per_option_cov": {
+        "rank": 2,
+        "top3": [
+          "ewha-e2-article-0004-part-001",
+          "ewha-e2-article-0005-part-001",
+          "ewha-e2-form-0285-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제2조"
+          ],
+          [
+            "제3조"
+          ],
+          []
+        ],
+        "n_queries": 5,
+        "query_names": [
+          "q0",
+          "q_A",
+          "q_B",
+          "q_C",
+          "q_D"
+        ],
+        "top3_support": [
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ]
+        ]
+      }
+    },
+    {
+      "question_id": "row-0006",
+      "no_source": false,
+      "question": {
+        "rank": 6,
+        "top3": [
+          "ewha-e2-article-0054-part-001",
+          "ewha-e2-addendum-0184-part-001",
+          "ewha-e2-addendum-0173-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제34조"
+          ],
+          [],
+          []
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q0"
+        ],
+        "top3_support": [
+          [
+            "q0"
+          ],
+          [],
+          []
+        ]
+      },
+      "concat": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0074-part-001",
+          "ewha-e2-article-0054-part-001",
+          "ewha-e2-article-0077-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제47조"
+          ],
+          [
+            "제34조"
+          ],
+          [
+            "제47조의4"
+          ]
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q_concat"
+        ],
+        "top3_support": [
+          [
+            "q_concat"
+          ],
+          [],
+          []
+        ]
+      },
+      "per_option": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0074-part-001",
+          "ewha-e2-article-0054-part-001",
+          "ewha-e2-article-0008-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제47조"
+          ],
+          [
+            "제34조"
+          ],
+          [
+            "제5조"
+          ]
+        ],
+        "n_queries": 5,
+        "query_names": [
+          "q0",
+          "q_A",
+          "q_B",
+          "q_C",
+          "q_D"
+        ],
+        "top3_support": [
+          [
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q_A",
+            "q_B",
+            "q_C"
+          ]
+        ]
+      },
+      "per_option_cov": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0074-part-001",
+          "ewha-e2-article-0054-part-001",
+          "ewha-e2-article-0008-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제47조"
+          ],
+          [
+            "제34조"
+          ],
+          [
+            "제5조"
+          ]
+        ],
+        "n_queries": 5,
+        "query_names": [
+          "q0",
+          "q_A",
+          "q_B",
+          "q_C",
+          "q_D"
+        ],
+        "top3_support": [
+          [
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q_A",
+            "q_B",
+            "q_C"
+          ]
+        ]
+      }
+    },
+    {
+      "question_id": "row-0007",
+      "no_source": false,
+      "question": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0054-part-001",
+          "ewha-e2-article-0051-part-001",
+          "ewha-e2-article-0074-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제34조"
+          ],
+          [
+            "제32조"
+          ],
+          [
+            "제47조"
+          ]
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q0"
+        ],
+        "top3_support": [
+          [
+            "q0"
+          ],
+          [],
+          []
+        ]
+      },
+      "concat": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0054-part-001",
+          "ewha-e2-article-0051-part-001",
+          "ewha-e2-article-0074-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제34조"
+          ],
+          [
+            "제32조"
+          ],
+          [
+            "제47조"
+          ]
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q_concat"
+        ],
+        "top3_support": [
+          [
+            "q_concat"
+          ],
+          [],
+          []
+        ]
+      },
+      "per_option": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0054-part-001",
+          "ewha-e2-article-0051-part-001",
+          "ewha-e2-article-0074-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제34조"
+          ],
+          [
+            "제32조"
+          ],
+          [
+            "제47조"
+          ]
+        ],
+        "n_queries": 5,
+        "query_names": [
+          "q0",
+          "q_A",
+          "q_B",
+          "q_C",
+          "q_D"
+        ],
+        "top3_support": [
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_B"
+          ]
+        ]
+      },
+      "per_option_cov": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0054-part-001",
+          "ewha-e2-article-0051-part-001",
+          "ewha-e2-article-0074-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제34조"
+          ],
+          [
+            "제32조"
+          ],
+          [
+            "제47조"
+          ]
+        ],
+        "n_queries": 5,
+        "query_names": [
+          "q0",
+          "q_A",
+          "q_B",
+          "q_C",
+          "q_D"
+        ],
+        "top3_support": [
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_B"
+          ]
+        ]
+      }
+    },
+    {
+      "question_id": "row-0008",
+      "no_source": false,
+      "question": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0072-part-001",
+          "ewha-e2-article-0056-part-001",
+          "ewha-e2-article-0057-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제45조"
+          ],
+          [
+            "제35조의2"
+          ],
+          [
+            "제35조의3"
+          ]
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q0"
+        ],
+        "top3_support": [
+          [
+            "q0"
+          ],
+          [],
+          []
+        ]
+      },
+      "concat": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0072-part-001",
+          "ewha-e2-article-0056-part-001",
+          "ewha-e2-article-0057-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제45조"
+          ],
+          [
+            "제35조의2"
+          ],
+          [
+            "제35조의3"
+          ]
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q0"
+        ],
+        "top3_support": [
+          [
+            "q0"
+          ],
+          [],
+          []
+        ]
+      },
+      "per_option": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0072-part-001",
+          "ewha-e2-article-0056-part-001",
+          "ewha-e2-article-0057-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제45조"
+          ],
+          [
+            "제35조의2"
+          ],
+          [
+            "제35조의3"
+          ]
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q0"
+        ],
+        "top3_support": [
+          [
+            "q0"
+          ],
+          [],
+          []
+        ]
+      },
+      "per_option_cov": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0072-part-001",
+          "ewha-e2-article-0056-part-001",
+          "ewha-e2-article-0057-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제45조"
+          ],
+          [
+            "제35조의2"
+          ],
+          [
+            "제35조의3"
+          ]
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q0"
+        ],
+        "top3_support": [
+          [
+            "q0"
+          ],
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "question_id": "row-0009",
+      "no_source": false,
+      "question": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0065-part-001",
+          "ewha-e2-article-0088-part-001",
+          "ewha-e2-article-0073-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제40조"
+          ],
+          [
+            "제52조"
+          ],
+          [
+            "제46조"
+          ]
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q0"
+        ],
+        "top3_support": [
+          [
+            "q0"
+          ],
+          [],
+          []
+        ]
+      },
+      "concat": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0065-part-001",
+          "ewha-e2-article-0083-part-001",
+          "ewha-e2-article-0073-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제40조"
+          ],
+          [
+            "제48조의4"
+          ],
+          [
+            "제46조"
+          ]
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q_concat"
+        ],
+        "top3_support": [
+          [
+            "q_concat"
+          ],
+          [],
+          []
+        ]
+      },
+      "per_option": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0065-part-001",
+          "ewha-e2-article-0088-part-001",
+          "ewha-e2-article-0073-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제40조"
+          ],
+          [
+            "제52조"
+          ],
+          [
+            "제46조"
+          ]
+        ],
+        "n_queries": 5,
+        "query_names": [
+          "q0",
+          "q_A",
+          "q_B",
+          "q_C",
+          "q_D"
+        ],
+        "top3_support": [
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_C",
+            "q_D"
+          ]
+        ]
+      },
+      "per_option_cov": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0065-part-001",
+          "ewha-e2-article-0088-part-001",
+          "ewha-e2-article-0073-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제40조"
+          ],
+          [
+            "제52조"
+          ],
+          [
+            "제46조"
+          ]
+        ],
+        "n_queries": 5,
+        "query_names": [
+          "q0",
+          "q_A",
+          "q_B",
+          "q_C",
+          "q_D"
+        ],
+        "top3_support": [
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_C",
+            "q_D"
+          ]
+        ]
+      }
+    },
+    {
+      "question_id": "row-0010",
+      "no_source": false,
+      "question": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0039-part-001",
+          "ewha-e2-article-0045-part-001",
+          "ewha-e2-article-0048-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제24조"
+          ],
+          [
+            "제28조"
+          ],
+          [
+            "제31조"
+          ]
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q0"
+        ],
+        "top3_support": [
+          [
+            "q0"
+          ],
+          [],
+          []
+        ]
+      },
+      "concat": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0039-part-001",
+          "ewha-e2-article-0045-part-001",
+          "ewha-e2-article-0048-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제24조"
+          ],
+          [
+            "제28조"
+          ],
+          [
+            "제31조"
+          ]
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q_concat"
+        ],
+        "top3_support": [
+          [
+            "q_concat"
+          ],
+          [],
+          []
+        ]
+      },
+      "per_option": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0039-part-001",
+          "ewha-e2-article-0045-part-001",
+          "ewha-e2-article-0048-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제24조"
+          ],
+          [
+            "제28조"
+          ],
+          [
+            "제31조"
+          ]
+        ],
+        "n_queries": 5,
+        "query_names": [
+          "q0",
+          "q_A",
+          "q_B",
+          "q_C",
+          "q_D"
+        ],
+        "top3_support": [
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_C",
+            "q_D"
+          ]
+        ]
+      },
+      "per_option_cov": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0039-part-001",
+          "ewha-e2-article-0045-part-001",
+          "ewha-e2-article-0048-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제24조"
+          ],
+          [
+            "제28조"
+          ],
+          [
+            "제31조"
+          ]
+        ],
+        "n_queries": 5,
+        "query_names": [
+          "q0",
+          "q_A",
+          "q_B",
+          "q_C",
+          "q_D"
+        ],
+        "top3_support": [
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_C",
+            "q_D"
+          ]
+        ]
+      }
+    },
+    {
+      "question_id": "row-0011",
+      "no_source": false,
+      "question": {
+        "rank": 3,
+        "top3": [
+          "ewha-e2-article-0051-part-001",
+          "ewha-e2-article-0052-part-001",
+          "ewha-e2-article-0054-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제32조"
+          ],
+          [
+            "제33조"
+          ],
+          [
+            "제34조"
+          ]
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q0"
+        ],
+        "top3_support": [
+          [
+            "q0"
+          ],
+          [],
+          []
+        ]
+      },
+      "concat": {
+        "rank": 3,
+        "top3": [
+          "ewha-e2-article-0051-part-001",
+          "ewha-e2-article-0052-part-001",
+          "ewha-e2-article-0054-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제32조"
+          ],
+          [
+            "제33조"
+          ],
+          [
+            "제34조"
+          ]
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q_concat"
+        ],
+        "top3_support": [
+          [
+            "q_concat"
+          ],
+          [],
+          []
+        ]
+      },
+      "per_option": {
+        "rank": 3,
+        "top3": [
+          "ewha-e2-article-0051-part-001",
+          "ewha-e2-article-0052-part-001",
+          "ewha-e2-article-0054-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제32조"
+          ],
+          [
+            "제33조"
+          ],
+          [
+            "제34조"
+          ]
+        ],
+        "n_queries": 5,
+        "query_names": [
+          "q0",
+          "q_A",
+          "q_B",
+          "q_C",
+          "q_D"
+        ],
+        "top3_support": [
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_C"
+          ]
+        ]
+      },
+      "per_option_cov": {
+        "rank": 3,
+        "top3": [
+          "ewha-e2-article-0051-part-001",
+          "ewha-e2-article-0052-part-001",
+          "ewha-e2-article-0054-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제32조"
+          ],
+          [
+            "제33조"
+          ],
+          [
+            "제34조"
+          ]
+        ],
+        "n_queries": 5,
+        "query_names": [
+          "q0",
+          "q_A",
+          "q_B",
+          "q_C",
+          "q_D"
+        ],
+        "top3_support": [
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_B",
+            "q_C",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_A",
+            "q_C"
+          ]
+        ]
+      }
+    },
+    {
+      "question_id": "row-0012",
+      "no_source": false,
+      "question": {
+        "rank": 6,
+        "top3": [
+          "ewha-e2-article-0004-part-001",
+          "ewha-e2-addendum-0143-part-001",
+          "ewha-e2-addendum-0143-part-002"
+        ],
+        "top3_articles": [
+          [
+            "제2조"
+          ],
+          [],
+          []
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q0"
+        ],
+        "top3_support": [
+          [
+            "q0"
+          ],
+          [],
+          []
+        ]
+      },
+      "concat": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0055-part-001",
+          "ewha-e2-article-0056-part-001",
+          "ewha-e2-article-0057-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제35조"
+          ],
+          [
+            "제35조의2"
+          ],
+          [
+            "제35조의3"
+          ]
+        ],
+        "n_queries": 1,
+        "query_names": [
+          "q_concat"
+        ],
+        "top3_support": [
+          [
+            "q_concat"
+          ],
+          [],
+          []
+        ]
+      },
+      "per_option": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0056-part-001",
+          "ewha-e2-article-0055-part-001",
+          "ewha-e2-article-0004-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제35조의2"
+          ],
+          [
+            "제35조"
+          ],
+          [
+            "제2조"
+          ]
+        ],
+        "n_queries": 5,
+        "query_names": [
+          "q0",
+          "q_A",
+          "q_B",
+          "q_C",
+          "q_D"
+        ],
+        "top3_support": [
+          [
+            "q_C"
+          ],
+          [
+            "q_A",
+            "q_B",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_B"
+          ]
+        ]
+      },
+      "per_option_cov": {
+        "rank": 1,
+        "top3": [
+          "ewha-e2-article-0056-part-001",
+          "ewha-e2-article-0055-part-001",
+          "ewha-e2-article-0004-part-001"
+        ],
+        "top3_articles": [
+          [
+            "제35조의2"
+          ],
+          [
+            "제35조"
+          ],
+          [
+            "제2조"
+          ]
+        ],
+        "n_queries": 5,
+        "query_names": [
+          "q0",
+          "q_A",
+          "q_B",
+          "q_C",
+          "q_D"
+        ],
+        "top3_support": [
+          [
+            "q_C"
+          ],
+          [
+            "q_A",
+            "q_B",
+            "q_D"
+          ],
+          [
+            "q0",
+            "q_B"
+          ]
+        ]
+      }
+    }
+  ]
+}
